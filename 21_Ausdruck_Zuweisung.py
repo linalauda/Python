@@ -33,3 +33,16 @@ g = h = i = 0
 print("g =", g)
 print("h =", h)
 print("i =", i)
+
+#Chain Assignment
+
+m = n = b = 33
+print(" verketete Ausdruck m =" , m)
+print(" verketete Ausdruck n =" , n)
+print(" verketete Ausdruck b =" , b)
+
+#
+
+j = 2 * (k := 9 + 4)  # k wird zu 7 zugewiesen
+print("j =", j)
+print("k =", k) 
