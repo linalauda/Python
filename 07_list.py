@@ -1,6 +1,6 @@
 früchte = ["Apfel", "Banane", "Kirsche", "Dattel", "Erdbeere"]
 print(früchte[0])  # Apfel
-print(früchte[4])  # Banane
+print(früchte[1])  # Banane
 
 früchte.append("Feige")  # Fügt "Feige" hinzu
 früchte.remove("Dattel")  # Entfernt "Dattel"

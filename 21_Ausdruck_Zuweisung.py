@@ -43,6 +43,9 @@ print(" verketete Ausdruck b =" , b)
 
 #
 
-j = 2 * (k := 9 + 4)  # k wird zu 7 zugewiesen
+j = 2 * (k := 9 + 4)  # k wird zu 13 zugewiesen
 print("j =", j)
 print("k =", k) 
+
+a = 5+ 7 
+5 + 7  = a
