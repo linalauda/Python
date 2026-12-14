@@ -1,0 +1,4 @@
+DEBUG:root:Programm gestartet
+INFO:root:Alles läuft gut
+WARNING:root:Achtung, etwas stimmt nicht!
+ERROR:root:Ein Fehler ist aufgetreten
